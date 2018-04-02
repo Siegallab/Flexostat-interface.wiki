@@ -1,1 +1,1 @@
-Welcome to the Flexostat-interface wiki!
+Please see the [WIKI.MD](https://github.com/Siegallab/Flexostat-interface/blob/master/WIKI.MD) for our wiki!
